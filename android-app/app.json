@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "MercadoEnFamilia",
+    "slug": "MercadoEnFamilia",
+    "scheme": "mercadoenfamilia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.jarviscott.MercadoEnFamilia"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La aplicación requiere acceso a tus fotos para que puedas seleccionar comprobantes de facturas y fotos de perfil.",
+          "cameraPermission": "La aplicación requiere acceso a tu cámara para tomar fotos de las facturas de compras."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "dbd7afb1-3b2f-4acd-9b9a-c05ae259cae0"
+      }
+    }
+  }
+}
